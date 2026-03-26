@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Menu</title>
+  <link rel="stylesheet" href="styledetail.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Dapur Alnesh</div>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="menu.html">Semua Menu</a>
+    <a href="#">Tentang Kami</a>
+  </nav>
+  <div class="nav-icons">
+    <a href="cart.html">
+      <img src="images/keranjang.png" class="icon">
+    </a>
+    <a href="profil.html">
+      <img src="images/profil.png" class="icon">
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="detail-hero">
+  <img id="gambar">
+</div>
+
+<!-- CONTENT -->
+<div class="detail-container">
+
+  <h2 id="namaMenu" class="detail-title"></h2>
+
+  <!-- DETAIL -->
+  <div class="detail-grid">
+    <div>
+      <p><b>Harga per pax</b></p>
+      <p><b>Minimum Pembelian</b></p>
+    </div>
+
+    <div class="right">
+      <p id="harga"></p>
+      <p id="minPax"></p>
+    </div>
+  </div>
+
+  <!-- LIST -->
+  <div class="detail-list">
+    <p><b>Isi:</b></p>
+    <ul id="isiMenu"></ul>
+  </div>
+
+  <!-- FORM -->
+  <div class="form-group">
+    <label>Jumlah pax</label>
+    <input type="number" placeholder="Masukkan jumlah">
+    <small class="warning">*Wajib diisi</small>
+  </div>
+
+  <div class="form-group">
+    <textarea placeholder="Catatan tambahan (opsional)"></textarea>
+  </div>
+
+  <button class="btn-full">Simpan Pesanan</button>
+
+</div>
+
+<script>
+const dataMenu = {
+  paket1: {
+    nama: "Nasi Kotak - Paket 1",
+    harga: "Rp 18.000",
+    min: "10 pax",
+    gambar: "images/paket 1.png",
+    isi: ["Nasi", "Ayam Serundeng", "Mie Goreng", "Sayur"]
+  },
+  paket2: {
+    nama: "Nasi Kotak - Paket 2",
+    harga: "Rp 18.000",
+    min: "10 pax",
+    gambar: "images/paket 2.png",
+    isi: ["Nasi", "Ayam Katsu", "Curry", "Sayur"]
+  },
+    paket3: {
+    nama: "Nasi Kotak - Paket 3",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 3.png",
+    isi: ["Nasi", "Ayam Bumbu Bali", "Mie Goreng", "Sayur", "Kerupuk"]
+  },
+    paket4: {
+    nama: "Nasi Kotak - Paket 4",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 4.png",
+    isi: ["Nasi", "Ayam Bakar", "Tahu Tempe Goreng", "Sayur", "Kerupuk"]
+  },
+    paket5: {
+    nama: "Nasi Kotak - Paket 5",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 5.png",
+    isi: ["Nasi", "Rolade Ayam", "Capcay", "Kerupuk"]
+  },
+    paket6: {
+    nama: "Nasi Kotak - Paket 6",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 6.png",
+    isi: ["Nasi", "Ayam Suwir", "Sambal Goreng Kentang", "Mie Goreng", "Telur"]
+  },
+    paket7: {
+    nama: "Nasi Kotak - Paket 7",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 7.png",
+    isi: ["Nasi", "Rendang", "Mie Goreng", "Sayur", "Kerupuk"]
+  },
+    paket8: {
+    nama: "Nasi Kotak - Paket 8",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 8.png",
+    isi: ["Nasi", "Ayam Bakar", "Urap-urap", "Tahu", "Peyek"]
+  },
+    paket9: {
+    nama: "Nasi Kotak - Paket 9",
+    harga: "Rp 20.000",
+    min: "10 pax",
+    gambar: "images/paket 9.png",
+    isi: ["Nasi Kuning", "Ayam Suwir", "Mie Goreng", "Telur Kecap", "Kerupuk"]
+  },
+    kuenampankecil: {
+    nama: "Kue Nampan - Kecil",
+    harga: "Rp 65.000",
+    min: " - ",
+    gambar: "images/kue 1.png",
+    isi: ["Kue Lapis", "Risol Mayo", "Klepon", "Brownies"]
+  },
+    kuenampansedang: {
+    nama: "Kue Nampan - Sedang",
+    harga: "Rp 80.000",
+    min: " - ",
+    gambar: "images/kue 2.png",
+    isi: ["Kue Lapis", "Dadar Gulung", "Risoles", "Klepon", "Pastel", "Putu Ayu"]
+  },
+    tumpengkecil: {
+    nama: "Tumpeng - Kecil",
+    harga: "Rp 525.000",
+    min: " - ",
+    gambar: "images/tumpengkecil.png",
+    isi: ["Kue Lapis", "Dadar Gulung", "Risoles", "Klepon", "Pastel", "Putu Ayu"]
+  },
+    tumpengsedang: {
+    nama: "Tumpeng  - Sedang",
+    harga: "Rp 550.000",
+    min: " - ",
+    gambar: "images/tumpengsedang.png",
+    isi: ["Kue Lapis", "Dadar Gulung", "Risoles", "Klepon", "Pastel", "Putu Ayu"]
+  },
+    tumpengbesar: {
+    nama: "Tumpeng - Sedang",
+    harga: "Rp 750.000",
+    min: " - ",
+    gambar: "images/tumpengbesar",
+    isi: ["Kue Lapis", "Dadar Gulung", "Risoles", "Klepon", "Pastel", "Putu Ayu"]
+  },
+};
+
+const params = new URLSearchParams(window.location.search);
+const menu = params.get("menu");
+
+const selected = dataMenu[menu] || dataMenu["paket1"];
+
+document.getElementById("namaMenu").innerText = selected.nama;
+document.getElementById("harga").innerText = selected.harga;
+document.getElementById("minPax").innerText = selected.min;
+document.getElementById("gambar").src = selected.gambar;
+
+let list = "";
+selected.isi.forEach(item => {
+  list += `<li>${item}</li>`;
+});
+document.getElementById("isiMenu").innerHTML = list;
+</script>
+
+</body>
+</html>
