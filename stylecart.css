@@ -7,16 +7,25 @@ body {
 .navbar {
   background: #FFA500;
   display: flex;
-  justify-content: space-between;
-  align-items: center; /* PENTING biar sejajar tengah */
+  align-items: center;
   padding: 10px 40px;
-  color: white;
+  position: relative; /* penting */
 }
 
+/* MENU KE TENGAH */
+.navbar nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 40px;
+}
+
+/* LINK */
 .navbar a {
   color: white;
-  margin: 0 10px;
   text-decoration: none;
+  font-weight: 500;
 }
 
 .navbar .active {
@@ -25,13 +34,9 @@ body {
 
 .nav-icons {
   display: flex;
-  gap: 15px;
-}
-
-.logo img {
-  height: 120px;
-  width: auto;
-  display: block;
+  gap: 20px;
+  align-items: center;
+  margin-left: auto; /* dorong ke kanan */
 }
 
 .icon {
@@ -43,6 +48,12 @@ body {
 
 .icon:hover {
   transform: scale(1.2);
+}
+
+.logo img {
+  height: 120px;
+  width: auto;
+  display: block;
 }
 
 .hero {
