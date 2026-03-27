@@ -1,0 +1,196 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #f5e6d3;
+}
+
+.navbar {
+  background: #FFA500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* PENTING biar sejajar tengah */
+  padding: 10px 40px;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.navbar .active {
+  font-weight: bold;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.logo img {
+  height: 120px;
+  width: auto;
+  display: block;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.hero h1 {
+  color: orange;
+  font-size: 40px;
+}
+
+.hero-img {
+  width: 250px;
+}
+
+.cart table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.cart-table thead tr {
+  border-bottom: 2px solid #000;
+}
+
+.cart th, td {
+  padding: 30px;
+  text-align: center;
+}
+
+.cart img {
+  width: 80px;
+}
+
+button {
+  padding: 5px 10px;
+}
+
+/* SECTION FORM */
+.form-section {
+  padding: 40px;
+  background: #f5e6d3;
+}
+
+/* GRID FORM */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* LABEL */
+.form-group label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* INPUT & TEXTAREA */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #aaa;
+  background: #f5e6d3;
+  outline: none;
+}
+
+/* TEXTAREA HEIGHT */
+.form-group textarea {
+  height: 80px;
+}
+
+/* WAJIB DIISI */
+.required {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* RINGKASAN ORDER */
+.summary {
+  margin-top: 40px;
+  background: #edd6b0;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* JUDUL */
+.summary h3 {
+  margin-bottom: 10px;
+}
+
+/* TOTAL ROW */
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* BUTTON CHECKOUT */
+.checkout-btn {
+  width: 100%;
+  background: #f4a300;
+  color: #a00000;
+  font-weight: bold;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  padding: 30px;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+
+  .detail-container {
+    padding: 15px;
+  }
+
+  .detail-grid {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+}

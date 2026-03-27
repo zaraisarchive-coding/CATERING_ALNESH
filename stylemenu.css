@@ -18,9 +18,10 @@ body {
   padding: 15px 40px;
 }
 
-.logo {
-  font-weight: bold;
-  color: #fff;
+.logo img {
+  height: 120px;
+  width: auto;
+  display: block;
 }
 
 .navbar nav a {
@@ -150,6 +151,23 @@ body {
 .btn-primary:hover {
   background: #ff5a00;
   color: white;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  padding: 30px;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 20px;
 }
 
 /* RESPONSIVE */

@@ -19,11 +19,12 @@ section {
 
 /* NAVBAR */
 .navbar {
+  background: #FFA500;
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  background: #FFA500;
-  padding: 15px 40px;
+  align-items: center; /* PENTING biar sejajar tengah */
+  padding: 10px 40px;
+  color: white;
 }
 
 .navbar nav {
@@ -43,6 +44,12 @@ section {
 .nav-icons {
   display: flex;
   gap: 15px;
+}
+
+.logo img {
+  height: 120px;
+  width: auto;
+  display: block;
 }
 
 .icon {
@@ -210,9 +217,14 @@ footer {
   text-align: center;
   margin-top: 20px;
 }
-
+/* RESPONSIVE */
 @media (max-width: 768px) {
-  .testi-grid {
-    grid-template-columns: 1fr;
+  .detail-grid {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .right {
+    text-align: left;
   }
 }

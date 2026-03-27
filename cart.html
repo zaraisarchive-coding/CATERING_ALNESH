@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Keranjang - Dapur Alnesh</title>
+  <link rel="stylesheet" href="stylecart.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <img src="images/Logo .png" alt="Logo">
+  </div>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="#">Semua Menu</a>
+    <a href="#">Tentang Kami</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Keranjang<br>Pesanan</h1>
+    <p>Temukan berbagai pilihan hidangan lezat dan sesuaikan pesanan Anda dengan kebutuhan acara.</p>
+  </div>
+  <img src="images/logo tumpeng.png" class="hero-img">
+  <img src="images/logo nasi.png" class="hero-img">
+</section>
+
+<!-- TABLE -->
+<section class="cart">
+  <table>
+<section class="cart">
+  <table class="cart-table">
+    <thead>
+      <tr>
+        <th>Produk</th>
+        <th>Nama</th>
+        <th>Harga</th>
+        <th>Jumlah</th>
+        <th>Subtotal</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+
+    <tbody id="cart-body">
+      <!-- nanti diisi JS -->
+    </tbody>
+  </table>
+</section>
+
+  </table>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+
+  <div class="form-grid">
+    
+    <div class="form-group">
+      <label>Nama Lengkap</label>
+      <input type="text">
+      <div class="required">*Wajib diisi</div>
+    </div>
+
+    <div class="form-group">
+      <label>Nomor Telepon</label>
+      <input type="text">
+      <div class="required">*Wajib diisi</div>
+    </div>
+
+    <div class="form-group">
+      <label>Catatan</label>
+      <textarea></textarea>
+      <div class="required">*Wajib diisi</div>
+    </div>
+
+    <div class="form-group">
+      <label>Alamat lengkap</label>
+      <textarea></textarea>
+      <div class="required">*Wajib diisi</div>
+    </div>
+
+  </div>
+
+  <!-- RINGKASAN -->
+  <div class="summary">
+    <h3>Ringkasan Order</h3>
+
+  <div class="total-row">
+   <span>Total</span>
+  <span id="total-harga">Rp 0</span>
+  </div>
+
+    <button class="checkout-btn">Checkout</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>Dapur Alnesh</h3>
+      <p>Menyajikan hidangan lezat & higienis</p>
+      <p>untuk setiap acara.</p>
+    </div>
+
+    <div>
+      <h4>Info</h4>
+      <p>FAQ & Bantuan</p>
+    </div>
+
+    <div>
+      <h4>Pages</h4>
+      <p>Tentang Kami</p>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Sidoarjo Jawa Timur</p>
+      <p>cateringalnesh@gmail.com</p>
+      <p>+62 896-3373-4285</p>
+      <p>Semua Metode Pembayaran</p>
+    </div>
+  </div>
+
+  <p class="copy">©2026.Dapur Alnesh.All right reserved</p>
+</footer>
+
+<script src="cart.js"></script>
+</body>
+</html>
